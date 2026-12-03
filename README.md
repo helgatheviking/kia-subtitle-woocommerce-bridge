@@ -1,8 +1,6 @@
 # KIA Subtitle WooCommerce Bridge
 
-Automatically show the KIA Subtitle on WooCommerce products.
-
-[Download plugin file](https://github.com/helgatheviking/kia-subtitle-woocommerce-bridge/archive/refs/heads/master.zip)
+Automatically included in KIA Subtitle 4.2.0 and therefore no longer needed.
 
 ## Known theme incompatibilities
 
